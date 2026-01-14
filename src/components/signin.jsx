@@ -25,7 +25,7 @@ const SignIn = () => {
   return (
     <div className="page">
       <div className="box">
-        <h2>Welcome Back</h2>
+        <h2>wellcome</h2>
         <p className="small">Sign in to continue</p>
 
         <form className="form">
